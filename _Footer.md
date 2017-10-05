@@ -1,3 +1,0 @@
-~~~
-Northstar Android Wiki
-~~~
