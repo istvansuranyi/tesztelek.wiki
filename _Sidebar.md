@@ -1,1 +1,3 @@
-test sidebar
+**Intro**
+* [[About lettuce]]
+* [[Who uses lettuce]]
