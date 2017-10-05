@@ -9,4 +9,4 @@
 | `asd ` | 328dp | ![](http://via.placeholder.com/328x25?text=+) |
 
 _*: Dimension values displayed here are just serving for visualising purpose and may not be accurate. 
-The values are displayed on the X-axis, Y-axis is not relevant and set to 25.
+The values are displayed on the X-axis, Y-axis is set to 25dp and it's not relevant._
