@@ -11,4 +11,4 @@
 | `northstarSecondaryHover` | #2a867a | ![](https://placehold.it/25/2a867a?text=+) |
 | `northstarSecondaryPressed` | #25776c | ![](https://placehold.it/25/25776c?text=+) |
 
-_*: The actual color displayed here may be different_
+_*: The color displayed here may be different than the one actually displayed on a phone_
