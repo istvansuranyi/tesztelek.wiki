@@ -1,3 +1,3 @@
 **Intro**
-* [[About lettuce]]
+* [[New Page]]
 * [[Who uses lettuce]]
