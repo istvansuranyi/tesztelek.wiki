@@ -11,7 +11,7 @@
 | `northstarSecondaryHover` | #2a867a | ![](https://placehold.it/25/2a867a?text=+) |
 | `northstarSecondaryPressed` | #25776c | ![](https://placehold.it/25/25776c?text=+) |
 
-###### *: The actual color displayed here may be different
+_*: The actual color displayed here may be different_
 
 
 | Resource name | Value | _Visualize (optional)_* |
