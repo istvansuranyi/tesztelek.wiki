@@ -1,3 +1,3 @@
 ~~~
-Northstar Wiki 0.1
+Northstar Android Wiki
 ~~~
