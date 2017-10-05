@@ -8,5 +8,5 @@
 | `northstar_button_height ` | 40dp | ![](http://via.placeholder.com/40x25?text=+) |
 | `asd ` | 328dp | ![](http://via.placeholder.com/328x25?text=+) |
 
-_*: Dimension values are displayed on the X-axis, Y-axis values are not relevant_
-
+_*: Dimension values displayed here are just serving for visualising purpose and may not be accurate. 
+The values are displayed on the X-axis, Y-axis is not relevant and set to 25.
